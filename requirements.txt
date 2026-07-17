@@ -1,0 +1,21 @@
+# requirements.txt
+# Brad Strategy — Volume Imbalance Gap Fill Scanner
+
+# Data & computation
+pandas
+numpy
+
+# MT5 data feed (Windows only)
+MetaTrader5
+
+# Telegram bot
+requests
+
+# Chart generation
+matplotlib
+
+# Trade log (execution bot)
+openpyxl
+
+# Environment variables
+python-dotenv
